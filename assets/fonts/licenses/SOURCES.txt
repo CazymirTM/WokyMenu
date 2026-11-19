@@ -1,0 +1,4 @@
+ui.ttf       Inter 4.0 Medium      (SIL OFL 1.1)  github.com/rsms/inter
+ui-bold.ttf  Inter 4.0 Bold        (SIL OFL 1.1)
+mono.ttf     JetBrains Mono 2.304  (SIL OFL 1.1)  github.com/JetBrains/JetBrainsMono
+icons.ttf    Font Awesome 6.5.2 Free Solid (SIL OFL 1.1 fonts)  fontawesome.com

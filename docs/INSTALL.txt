@@ -1,0 +1,30 @@
+WokyMenu - in-game mod menu for Scrap Mechanic Survival
+=========================================================
+
+Made for Scrap Mechanic 1.0.7a (Steam, Windows 64-bit).
+
+REQUIRES SMLoader 1.0.0 or newer: https://github.com/CazymirTM/SMLoader
+
+INSTALL
+-------
+1. Install SMLoader first (see its README).
+2. Open your game folder:
+   Steam -> right-click Scrap Mechanic -> Manage -> Browse local files.
+3. Copy the  SMLoader  folder from this zip into the game folder and allow it
+   to merge with the existing SMLoader folder.
+   (It adds SMLoader\mods\WokyMenu.dll and SMLoader\WokyMenu\fonts.)
+4. Start the game, load a Survival world, press INSERT.
+
+USE
+---
+- INSERT opens/closes the menu (you can change the key in Settings).
+  ESC also closes it.
+- Survival only. Gameplay cheats work only in worlds you host.
+- The Blueprint spawner can damage a save if you spawn broken or modded
+  blueprints. Back up your world first.
+
+UNINSTALL
+---------
+Delete  SMLoader\mods\WokyMenu.dll  (and the  SMLoader\WokyMenu  folder).
+
+Not affiliated with or endorsed by Axolot Games.
