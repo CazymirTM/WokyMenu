@@ -4,7 +4,7 @@ An in-game mod menu for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader). Press **INSERT** in a
 Survival world.
 
-> Requires **SMLoader 1.0.0+** · Scrap Mechanic **1.0.7a** (Steam, Windows x64) ·
+> Requires **SMLoader 1.0.0+** · Scrap Mechanic **1.1** (Steam, Windows x64) ·
 > Survival only · gameplay cheats only in worlds you host
 
 ## Features

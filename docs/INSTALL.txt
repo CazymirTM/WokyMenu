@@ -1,7 +1,7 @@
 WokyMenu - in-game mod menu for Scrap Mechanic Survival
 =========================================================
 
-Made for Scrap Mechanic 1.0.7a (Steam, Windows 64-bit).
+Made for Scrap Mechanic 1.1 (Steam, Windows 64-bit).
 
 REQUIRES SMLoader 1.0.0 or newer: https://github.com/CazymirTM/SMLoader
 
